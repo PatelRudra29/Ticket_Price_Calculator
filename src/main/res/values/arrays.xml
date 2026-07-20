@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="transport_modes">
+        <item>Flight</item>
+        <item>Bus</item>
+        <item>Taxi</item>
+    </string-array>
+
+    <string-array name="ticket_types">
+        <item>Economy / Standard</item>
+        <item>Business / Premium</item>
+        <item>First Class / Luxury</item>
+    </string-array>
+
+    <string-array name="destinations">
+        <item>Delhi</item>
+        <item>Mumbai</item>
+        <item>Bangalore</item>
+        <item>Kolkata</item>
+        <item>Chennai</item>
+        <item>Hyderabad</item>
+    </string-array>
+</resources>
